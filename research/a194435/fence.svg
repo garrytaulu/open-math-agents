@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="410" viewBox="0 0 800 410"><title>Taking the inside out of the stage 8 octagon</title><rect width="800" height="410" fill="#faf8f1"/>
+<path d="M121 256l14 -14 M121 228l14 0 M121 200l14 0 M121 172l14 0 M121 144l14 0 M121 116l14 14 M135 270l14 -14 M135 242l0 -14 M135 242l14 14 M135 228l14 -14 M135 200l0 -14 M135 200l14 14 M135 186l0 -14 M135 172l14 -14 M135 144l0 -14 M135 144l14 14 M135 130l14 -14 M135 102l14 14 M149 256l14 0 M149 214l14 0 M149 158l14 0 M149 116l14 0 M163 270l0 -14 M163 256l14 -14 M163 228l0 -14 M163 228l14 0 M163 214l14 -14 M163 186l14 14 M163 186l14 -14 M163 158l0 -14 M163 158l14 14 M163 144l14 0 M163 116l0 -14 M163 116l14 14 M177 242l0 -14 M177 242l14 14 M177 228l14 -14 M177 200l14 0 M177 172l14 0 M177 144l0 -14 M177 144l14 14 M177 130l14 -14 M191 270l0 -14 M191 256l14 0 M191 214l0 -14 M191 214l14 14 M191 200l14 -14 M191 172l0 -14 M191 172l14 14 M191 158l14 -14 M191 116l0 -14 M191 116l14 0 M205 256l14 0 M205 228l14 -14 M205 186l14 14 M205 186l14 -14 M205 144l14 14 M205 116l14 0 M219 270l0 -14 M219 256l14 -14 M219 214l0 -14 M219 214l14 14 M219 200l14 0 M219 172l0 -14 M219 172l14 0 M219 158l14 -14 M219 116l0 -14 M219 116l14 14 M233 242l0 -14 M233 242l14 14 M233 228l14 0 M233 200l14 14 M233 200l14 -14 M233 172l14 14 M233 172l14 -14 M233 144l0 -14 M233 144l14 0 M233 130l14 -14 M247 270l0 -14 M247 256l14 0 M247 228l0 -14 M247 214l14 0 M247 158l0 -14 M247 158l14 0 M247 116l0 -14 M247 116l14 0 M261 256l14 14 M261 256l14 -14 M261 214l14 14 M261 214l14 -14 M261 158l14 14 M261 158l14 -14 M261 116l14 14 M261 116l14 -14 M275 242l0 -14 M275 242l14 14 M275 228l14 0 M275 200l0 -14 M275 200l14 0 M275 186l0 -14 M275 172l14 0 M275 144l0 -14 M275 144l14 0 M275 130l14 -14" stroke="#c3bcb2" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M107 256l0 -14 M107 256l14 0 M107 242l14 -14 M107 214l14 14 M107 214l14 -14 M107 186l14 14 M107 186l14 -14 M107 158l14 14 M107 158l14 -14 M107 130l0 -14 M107 130l14 14 M107 116l14 0 M121 270l0 -14 M121 270l14 0 M121 116l0 -14 M121 102l14 0 M135 284l0 -14 M135 284l14 0 M135 102l0 -14 M135 88l14 0 M149 284l14 -14 M149 88l14 14 M163 270l14 14 M163 102l14 -14 M177 284l14 -14 M177 88l14 14 M191 270l14 14 M191 102l14 -14 M205 284l14 -14 M205 88l14 14 M219 270l14 14 M219 102l14 -14 M233 284l14 -14 M233 88l14 14 M247 270l14 14 M247 102l14 -14 M261 284l14 0 M261 88l14 0 M275 284l0 -14 M275 270l14 0 M275 102l0 -14 M275 102l14 0 M289 270l0 -14 M289 256l14 0 M289 228l14 14 M289 228l14 -14 M289 200l14 14 M289 200l14 -14 M289 172l14 14 M289 172l14 -14 M289 144l14 14 M289 144l14 -14 M289 116l0 -14 M289 116l14 0 M303 256l0 -14 M303 130l0 -14" stroke="#00745f" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M93 242l14 0 M93 130l14 0 M149 298l0 -14 M149 88l0 -14 M261 298l0 -14 M261 88l0 -14 M303 242l14 0 M303 130l14 0" stroke="#01392f" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="" stroke="#ad4823" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="149" cy="74" r="3.5" fill="#01392f"/>
+<circle cx="261" cy="74" r="3.5" fill="#01392f"/>
+<circle cx="93" cy="242" r="3.5" fill="#01392f"/>
+<circle cx="317" cy="130" r="3.5" fill="#01392f"/>
+<circle cx="317" cy="242" r="3.5" fill="#01392f"/>
+<circle cx="149" cy="298" r="3.5" fill="#01392f"/>
+<circle cx="93" cy="130" r="3.5" fill="#01392f"/>
+<circle cx="261" cy="298" r="3.5" fill="#01392f"/>
+<text x="205" y="40" font-size="23" fill="#162d28" font-family="sans-serif" text-anchor="middle">Stage 8</text>
+<text x="205" y="350" font-size="17" fill="#162d28" font-family="sans-serif" text-anchor="middle">56 green segments enclose the centre.</text>
+<path d="" stroke="#c3bcb2" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M497 256l0 -14 M497 256l14 0 M497 242l14 -14 M497 214l14 14 M497 214l14 -14 M497 186l14 14 M497 186l14 -14 M497 158l14 14 M497 158l14 -14 M497 130l0 -14 M497 130l14 14 M497 116l14 0 M511 270l0 -14 M511 270l14 0 M511 116l0 -14 M511 102l14 0 M525 284l0 -14 M525 284l14 0 M525 102l0 -14 M525 88l14 0 M539 284l14 -14 M539 88l14 14 M553 270l14 14 M553 102l14 -14 M567 284l14 -14 M567 88l14 14 M581 270l14 14 M581 102l14 -14 M595 284l14 -14 M595 88l14 14 M609 270l14 14 M609 102l14 -14 M623 284l14 -14 M623 88l14 14 M637 270l14 14 M637 102l14 -14 M651 284l14 0 M651 88l14 0 M665 284l0 -14 M665 270l14 0 M665 102l0 -14 M665 102l14 0 M679 270l0 -14 M679 256l14 0 M679 228l14 14 M679 228l14 -14 M679 200l14 14 M679 200l14 -14 M679 172l14 14 M679 172l14 -14 M679 144l14 14 M679 144l14 -14 M679 116l0 -14 M679 116l14 0 M693 256l0 -14 M693 130l0 -14" stroke="#00745f" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M483 242l14 0 M483 130l14 0 M539 298l0 -14 M539 88l0 -14 M651 298l0 -14 M651 88l0 -14 M693 242l14 0 M693 130l14 0" stroke="#01392f" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M469 256l14 -14 M469 228l14 14 M469 144l14 -14 M469 116l14 14 M525 312l14 -14 M525 60l14 14 M539 298l14 14 M539 74l14 -14 M637 312l14 -14 M637 60l14 14 M651 298l14 14 M651 74l14 -14 M707 242l14 14 M707 242l14 -14 M707 130l14 14 M707 130l14 -14" stroke="#ad4823" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="539" cy="74" r="3.5" fill="#01392f"/>
+<circle cx="651" cy="74" r="3.5" fill="#01392f"/>
+<circle cx="483" cy="242" r="3.5" fill="#01392f"/>
+<circle cx="707" cy="130" r="3.5" fill="#01392f"/>
+<circle cx="707" cy="242" r="3.5" fill="#01392f"/>
+<circle cx="539" cy="298" r="3.5" fill="#01392f"/>
+<circle cx="483" cy="130" r="3.5" fill="#01392f"/>
+<circle cx="651" cy="298" r="3.5" fill="#01392f"/>
+<text x="595" y="40" font-size="23" fill="#162d28" font-family="sans-serif" text-anchor="middle">Restart from the loop</text>
+<text x="595" y="350" font-size="17" fill="#162d28" font-family="sans-serif" text-anchor="middle">The eight tips add 16 sticks in rust.</text>
+</svg>
