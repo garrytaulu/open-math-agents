@@ -1,5 +1,7 @@
 # Where the 16 toothpicks come from
 
+[Follow-up: the closed loop at every doubling](FENCE.md) gives the ring reduction, two Lean-checked lemmas, and larger finite tests.
+
 Omar E. Pol conjectured in 2011 that exactly 16 sticks are born at stage `2^k + 1` for every integer `k ≥ 1` in the four-armed growth pattern A194435. We give a geometric argument for the converse among odd stages and a sharper count of growth on the boundary. The conjectured absence of internal growth at *every* such stage remains open here.
 
 ![Stages 15 and 17 with the new boundary and interior sticks highlighted](stages.svg)
